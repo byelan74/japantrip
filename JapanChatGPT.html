@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>🌸 ทริปญี่ปุ่น 9–16 เม.ย. 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- ฟอนต์ไทยอ่านง่าย -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #f5f5fb;
+      --bg-alt: #ffffff;
+      --primary: #f06292;
+      --primary-soft: #ffe4ee;
+      --accent: #42a5f5;
+      --text-main: #222222;
+      --text-soft: #666666;
+      --border-soft: #e0e0f0;
+      --shadow-soft: 0 12px 30px rgba(15, 23, 42, 0.08);
+      --radius-lg: 18px;
+      --radius-xl: 24px;
+      --chip-bg: #f3f4ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans Thai", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: radial-gradient(circle at top, #ffe9f2 0, #f5f5fb 45%, #f0f4ff 100%);
+      color: var(--text-main);
+    }
+
+    .page {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 16px 16px 40px;
+    }
+
+    @media (min-width: 768px) {
+      .page {
+        padding: 24px 24px 56px;
+      }
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #ffebf2, #e3f2fd);
+      border-radius: var(--radius-xl);
+      padding: 20px 18px 18px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "✈️";
+      position: absolute;
+      right: 24px;
+      top: 16px;
+      font-size: 32px;
+      opacity: 0.35;
+    }
+
+    .hero-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 4px;
+    }
+
+    .hero-sub {
+      margin: 0;
+      color: var(--text-soft);
+      font-size: 0.94rem;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 12px 0 8px;
+    }
+
+    .chip {
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      background: rgba(255,255,255,0.85);
+      border: 1px solid rgba(255,255,255,0.9);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #444;
+      backdrop-filter: blur(8px);
+    }
+
+    .chip-strong {
+      background: var(--primary-soft);
+      border-color: #ffc1dd;
+      color: #ad1457;
+      font-weight: 600;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 8px;
+      font-size: 0.85rem;
+    }
+
+    @media (min-width: 640px) {
+      .hero-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .hero-item-title {
+      font-weight: 600;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-soft);
+      margin-bottom: 4px;
+    }
+
+    .hero-item-body {
+      background: rgba(255,255,255,0.9);
+      border-radius: 14px;
+      padding: 8px 10px;
+      border: 1px solid rgba(255,255,255,0.9);
+    }
+
+    .hero-small-note {
+      margin-top: 8px;
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    /* NAV */
+    .quick-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      margin: 14px 0 18px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.92);
+      border: 1px solid var(--border-soft);
+      backdrop-filter: blur(12px);
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .quick-nav a {
+      flex: 0 0 auto;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      text-decoration: none;
+      color: var(--text-soft);
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .quick-nav a span {
+      margin-right: 4px;
+    }
+
+    .quick-nav a:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: #fff0f6;
+    }
+
+    .quick-nav a.primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: transparent;
+      font-weight: 600;
+      box-shadow: 0 6px 20px rgba(244, 143, 177, 0.5);
+    }
+
+    /* SECTION */
+    section {
+      margin-bottom: 24px;
+    }
+
+    .section-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: 16px 14px;
+      border: 1px solid rgba(255,255,255,0.9);
+    }
+
+    @media (min-width: 768px) {
+      .section-card {
+        padding: 20px 18px;
+      }
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .section-title-badge {
+      font-size: 0.78rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--chip-bg);
+      color: var(--text-soft);
+    }
+
+    .section-desc {
+      font-size: 0.82rem;
+      color: var(--text-soft);
+      margin-bottom: 10px;
+    }
+
+    /* OVERVIEW TABLE */
+    .table-wrapper {
+      margin-top: 6px;
+      border-radius: 14px;
+      border: 1px solid var(--border-soft);
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 0.8rem;
+      min-width: 520px;
+    }
+
+    thead {
+      background: #f8f5ff;
+    }
+
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid #f0f0f5;
+      vertical-align: top;
+    }
+
+    th {
+      text-align: left;
+      font-weight: 600;
+      color: var(--text-soft);
+    }
+
+    tbody tr:nth-child(even) {
+      background: #fcfcff;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* DAY CARDS (details/summary) */
+    .day-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    details.day-card {
+      border-radius: 16px;
+      border: 1px solid var(--border-soft);
+      background: #ffffff;
+      padding: 10px 12px;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    details.day-card[open] {
+      border-color: #f8bbd0;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    details.day-card summary {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      list-style: none;
+      cursor: pointer;
+    }
+
+    details.day-card summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .day-pill {
+      font-size: 0.75rem;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: #ad1457;
+      font-weight: 600;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .day-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .day-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .day-sub {
+      font-size: 0.8rem;
+      color: var(--text-soft);
+    }
+
+    .day-tagline {
+      font-size: 0.75rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-top: 4px;
+    }
+
+    .day-chevron {
+      font-size: 0.9rem;
+      opacity: 0.65;
+      padding-left: 4px;
+      padding-top: 2px;
+    }
+
+    .day-content {
+      margin-top: 10px;
+      border-top: 1px dashed #f0bfd2;
+      padding-top: 10px;
+      font-size: 0.82rem;
+      color: #333;
+    }
+
+    .day-section-title {
+      font-weight: 600;
+      margin: 8px 0 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .day-section-title span.icon {
+      font-size: 1rem;
+    }
+
+    .timeline {
+      list-style: none;
+      padding-left: 0;
+      margin: 4px 0 8px;
+    }
+
+    .timeline li {
+      padding: 3px 0;
+    }
+
+    .bullet-list {
+      padding-left: 18px;
+      margin: 4px 0 6px;
+    }
+
+    .bullet-list li {
+      margin-bottom: 2px;
+    }
+
+    .callout {
+      margin-top: 6px;
+      padding: 7px 9px;
+      border-radius: 12px;
+      background: #fff7fb;
+      border: 1px dashed #f8bbd0;
+      font-size: 0.78rem;
+      color: #ad1457;
+    }
+
+    /* FOOTER SUMMARY */
+    .highlight-list {
+      font-size: 0.8rem;
+      padding-left: 18px;
+      margin: 6px 0 4px;
+    }
+
+    .note-box {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 12px;
+      background: #f8f9ff;
+      border: 1px dashed #c5cae9;
+      font-size: 0.78rem;
+      color: #3949ab;
+    }
+
+    /* SMALL HELPER BADGE LINE */
+    .design-note {
+      margin-top: 6px;
+      font-size: 0.8rem;
+      padding: 8px 10px;
+      border-radius: 12px;
+      background: #fffdf5;
+      border: 1px dashed #ffe082;
+      color: #8d6e63;
+    }
+
+    /* SCROLLBAR (เบาๆ) */
+    ::-webkit-scrollbar {
+      height: 5px;
+      width: 5px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #d1c4e9;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- HERO -->
+    <header class="hero">
+      <h1 class="hero-title">
+        🌸 ทริปญี่ปุ่น 9–16 เม.ย. 2026
+      </h1>
+      <p class="hero-sub">
+        เส้นทาง: Narita ✈️ → Kawaguchiko 🚗 → Hakone/Owakudani → Tokyo (Ueno base) → Nikko → Narita
+      </p>
+
+      <div class="hero-tags">
+        <span class="chip chip-strong">👥 กลุ่ม 6 คน (2 คู่ + ผส.)</span>
+        <span class="chip">🌸 ซากุระ &amp; วิวฟูจิ</span>
+        <span class="chip">🥚 ไข่ดำ Owakudani</span>
+        <span class="chip">🛍️ Gotemba + ช้อป Tokyo</span>
+        <span class="chip">🚆 Nikko 1 day trip</span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <div class="hero-item-title">ช่วงวันที่</div>
+          <div class="hero-item-body">
+            9–16 เม.ย. 2026<br />
+            ✈️ ไปถึง NRT ~13:30 (9 เม.ย.)<br />
+            ✈️ เครื่องกลับ 13:25 (16 เม.ย.)
+          </div>
+        </div>
+        <div>
+          <div class="hero-item-title">สไตล์ทริป</div>
+          <div class="hero-item-body">
+            - ชิลล์ เดินทางสบายๆ<br />
+            - วิ่งเช้าแถวฟูจิ / Tokyo<br />
+            - สลับวันหนัก–วันเบา เผื่อผู้สูงอายุพัก
+          </div>
+        </div>
+        <div>
+          <div class="hero-item-title">วิธีเดินทางหลัก</div>
+          <div class="hero-item-body">
+            🚗 9–12 เม.ย. รถเช่า Alphard 7 ที่นั่ง (รับที่ Narita, คืนที่ Tokyo)<br />
+            🚆 12–16 เม.ย. รถไฟ/รถใต้ดิน + Skyliner + JR ไป Nikko
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-small-note">
+        ✅ ออกแบบให้ “วันเดินทางไกล/เดินเยอะ” ตามด้วย “วันเบา/วันช้อป” เพื่อลดความล้าของผู้สูงอายุ
+      </div>
+    </header>
+
+    <!-- QUICK NAV -->
+    <nav class="quick-nav">
+      <a href="#overview" class="primary"><span>🗺️</span>ภาพรวมทริป</a>
+      <a href="#day-plan"><span>📅</span>แผนรายวัน</a>
+      <a href="#summary"><span>✅</span>จุดเด่นแผน</a>
+      <a href="#ideas"><span>🧩</span>ปรับแต่งเพิ่มเอง</a>
+    </nav>
+
+    <!-- OVERVIEW -->
+    <section id="overview">
+      <div class="section-card">
+        <div class="section-header">
+          <div class="section-title">
+            🗺️ ภาพรวมทั้งทริป
+            <span class="section-title-badge">ดูเร็วใน 1 ตาราง</span>
+          </div>
+        </div>
+        <p class="section-desc">
+          ใช้ตารางนี้ดู “ธีมของแต่ละวัน” แบบคร่าว ๆ ก่อนจะลงรายละเอียดรายวันด้านล่าง
+        </p>
+
+        <div class="table-wrapper">
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>วันที่</th>
+                  <th>ฐานที่พัก</th>
+                  <th>ไฮไลต์หลัก</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>9 เม.ย.</td>
+                  <td>Kawaguchiko</td>
+                  <td>ถึง Narita → รับรถ → ขับเข้า Kawaguchiko (วันเดินทาง+พัก)</td>
+                </tr>
+                <tr>
+                  <td>10 เม.ย.</td>
+                  <td>Kawaguchiko</td>
+                  <td>วิ่งเช้า, Ropeway วิวฟูจิ, Oishi Park, Oshino Hakkai</td>
+                </tr>
+                <tr>
+                  <td>11 เม.ย.</td>
+                  <td>Kawaguchiko</td>
+                  <td>Hakone Day Trip: Owakudani (ไข่ดำ) → Ropeway → Gotemba Outlet → กลับ Kawa</td>
+                </tr>
+                <tr>
+                  <td>12 เม.ย.</td>
+                  <td>Tokyo (Ueno)</td>
+                  <td>ขับเข้า Tokyo, คืนรถ, Ueno Park ซากุระ, Ameyoko</td>
+                </tr>
+                <tr>
+                  <td>13 เม.ย.</td>
+                  <td>Tokyo (Ueno)</td>
+                  <td>Asakusa, Sensoji, Sumida Park, Tokyo Skytree Town</td>
+                </tr>
+                <tr>
+                  <td>14 เม.ย.</td>
+                  <td>Tokyo (Ueno)</td>
+                  <td>Nikko Day Trip: Shinkyo Bridge, Tamozawa Villa, Kanmangafuchi Abyss</td>
+                </tr>
+                <tr>
+                  <td>15 เม.ย.</td>
+                  <td>Tokyo (Ueno)</td>
+                  <td>วันช้อปปิง: Shinjuku / Shibuya / Ginza ตามใจกลุ่ม</td>
+                </tr>
+                <tr>
+                  <td>16 เม.ย.</td>
+                  <td>—</td>
+                  <td>เช็คเอาต์ Ueno → Keisei Skyliner → Narita ✈️ กลับไทย</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="design-note">
+          🧓 <strong>Design ของแผน:</strong> วันหนัก (เดินเยอะ/เดินทางไกล) จะตามด้วยวันเบา/วันช้อป เพื่อให้ผู้สูงอายุพักได้ ไม่ล้าเกิน
+        </div>
+      </div>
+    </section>
+
+    <!-- DAILY PLAN -->
+    <section id="day-plan">
+      <div class="section-card">
+        <div class="section-header">
+          <div class="section-title">
+            📅 รายละเอียดรายวัน
+            <span class="section-title-badge">แตะเปิด–ปิดดูแต่ละวัน</span>
+          </div>
+        </div>
+        <p class="section-desc">
+          ใช้เป็น “หน้าแผนหลัก” เวลาไปถึงญี่ปุ่นแล้วเปิดดูจากมือถือก็ยังอ่านง่าย แบ่งเป็น Day 1–8 พร้อมทริกเล็ก ๆ น้อย ๆ
+        </p>
+
+        <div class="day-list">
+          <!-- Day 1 -->
+          <details class="day-card" open>
+            <summary>
+              <div class="day-pill">Day 1 · 9 เม.ย. 2026</div>
+              <div class="day-main">
+                <div class="day-title">
+                  Narita → Kawaguchiko
+                  <span class="day-tagline">วันเดินทาง + เช็คอินทำความคุ้นเคยเมืองฟูจิ</span>
+                </div>
+                <div class="day-sub">
+                  ✈️ ถึงสนามบิน → รับรถ Alphard → ทางด่วนเข้า Kawaguchiko → เช็กอิน &amp; พัก
+                </div>
+              </div>
+              <div class="day-chevron">⌄</div>
+            </summary>
+            <div class="day-content">
+              <div class="day-section-title"><span class="icon">🕒</span>ประมาณการเวลา</div>
+              <ul class="timeline">
+                <li>13:30 ✈️ ถึงสนามบิน Narita (NRT)</li>
+                <li>14:00–15:30 ผ่าน ตม. + รับกระเป๋า + เดินไปเคาน์เตอร์เช่ารถ</li>
+                <li>15:30–18:30 ขับ NRT → Kawaguchiko (แวะพัก 1 จุดที่ Service Area)</li>
+                <li>~19:00 เช็กอินโรงแรม → ทานข้าว → พัก</li>
+              </ul>
+
+              <div class="day-section-title"><span class="icon">🚗</span>แผนการเดินทาง</div>
+              <ul class="bullet-list">
+                <li>รับรถ Alphard จากบริษัทรถเช่าในสนามบิน (Toyota / Nippon / Times ฯลฯ)</li>
+                <li>ขอ <strong>ETC card</strong> ติดรถไว้จ่ายทางด่วนอัตโนมัติ</li>
+                <li>ใช้ระบบนำทางในรถ (ตั้งภาษาอังกฤษ) หรือ Google Maps ผ่าน CarPlay / Android Auto</li>
+                <li>วิ่งทางด่วนเส้น Tokyo → Chuo Expressway → Fuji/Kawaguchiko</li>
+                <li>แวะ Service Area ระหว่างทาง (ห้องน้ำสะดวก + ร้านอาหารครบ)</li>
+                <li>ถึงที่พัก Kawaguchiko → เช็กอิน → เดินเล่นรอบทะเลสาบถ้ายังมีแรง</li>
+              </ul>
+
+              <div class="day-section-title"><span class="icon">💡</span>ทริก &amp; Tips</div>
+              <div class="callout">
+                • <strong>ยังไม่ควรไป Oshino Hakkai วันนี้</strong> – ถึง Fuji ช่วงเย็นแสงหมด / คนเหนื่อยจากไฟลต์<br />
+                • บอกผู้สูงอายุให้เปลี่ยนรองเท้าเป็นคู่ที่ใส่สบายตั้งแต่วันแรก<br />
+                • รถญี่ปุ่นเลนซ้ายเหมือนไทย แต่เข้าทางด่วนให้ดูช่อง
+                <strong>ETC vs ช่องเงินสด</strong> ให้ถูกต้อง (มีป้ายสีม่วง ETC ชัดเจน)
+              </div>
+            </div>
+          </details>
+
+          <!-- Day 2 -->
+          <details class="day-card">
+            <summary>
+              <div class="day-pill">Day 2 · 10 เม.ย. 2026</div>
+              <div class="day-main">
+                <div class="day-title">
+                  Kawaguchiko · Ropeway + Oishi Park + Oshino Hakkai
+                </div>
+                <div class="day-sub">
+                  🏃‍♂️ วิ่งเช้า + วิวฟูจิเต็ม ๆ + ดอกไม้ริมทะเลสาบ + หมู่บ้านน้ำใส Oshino
+                </div>
+              </div>
+              <div class="day-chevron">⌄</div>
+            </summary>
+            <div class="day-content">
+              <div class="day-section-title"><span class="icon">🏃‍♂️</span>เช้า – วิ่งชมฟูจิ &amp; เริ่มวันแบบชิล ๆ</div>
+              <ul class="bullet-list">
+                <li>วิ่งเช้ารอบทะเลสาบ (เลือกช่วงฟุตบาทกว้าง เช่นฝั่ง North shore)</li>
+                <li>กลับมาทานอาหารเช้าโรงแรม</li>
+                <li>ให้ผู้สูงอายุเริ่มวันสายหน่อย ~09:00–10:00</li>
+              </ul>
+
+              <div class="day-section-title"><span class="icon">🚡</span>สาย: Mt. Fuji Panoramic Ropeway</div>
+              <ul class="bullet-list">
+                <li>ขับรถไป <strong>Mt. Fuji Panoramic Ropeway</strong> ใกล้สถานี Kawaguchiko</li>
+                <li><strong>จุดจอดรถ:</strong> ลานจอดใกล้สถานีกระเช้า (ป้าย “Ropeway Parking”) ค่าจอด ~200–300 เยน/ชม</li>
+                <li>นั่งกระเช้าขึ้นจุดชมวิวบนเขา เห็นฟูจิ + ทะเลสาบแบบเต็มตา</li>
+              </ul>
+              <div class="callout">
+                💡 ถ้าอากาศโปร่ง แนะนำขึ้นช่วง 10:00–11:00 แสงสวย คนยังไม่แน่นมาก เหมาะกับผู้สูงอายุ
+              </div>
+
+              <div class="day-section-title"><span class="icon">🌸</span>เที่ยง–บ่ายต้น: Oishi Park</div>
+              <ul class="bullet-list">
+                <li>ขับเลียบทะเลสาบไป <strong>Oishi Park</strong> (ฝั่งตรงข้าม Ropeway)</li>
+                <li><strong>ที่จอดรถ:</strong> Oishi Park Parking ส่วนใหญ่ฟรี หรือมีค่าจอดเล็กน้อย</li>
+                <li>เดินชมฟูจิกับดอกไม้/ซากุระ + แวะร้านกาแฟ/soft cream/ของฝาก</li>
+              </ul>
+              <div class="callout">
+                👟 ทางเดินเรียบ เหมาะให้ผู้สูงอายุเดินช้า ๆ ถ้าแดดแรง พักเป็นช่วง ๆ ในโซนร้านกาแฟ
+              </div>
+
+              <div class="day-section-title"><span class="icon">💧</span>บ่าย: Oshino Hakkai (หมู่บ้านน้ำใส)</div>
+              <ul class="bullet-list">
+                <li>ออกจาก Oishi Park → ขับไป <strong>Oshino Hakkai</strong> (~40–50 นาที)</li>
+                <li><strong>ที่จอดรถ:</strong> ลานรอบหมู่บ้าน (Oshino Hakkai Parking) ประมาณ 300–500 เยน/คัน</li>
+                <li>ชมบ่อน้ำใสจากน้ำละลายหิมะฟูจิ + ทางเดินรอบบ่อ + ร้านอาหาร/ของกินพื้นเมือง</li>
+              </ul>
+              <div class="callout">
+                • ให้ผู้สูงอายุเดินเฉพาะโซนรอบบ่อหลักก็ได้ ฟีลยังครบ<br />
+                • ระวังพื้นลื่นถ้าฝนตกหรือมีน้ำกระเซ็น
+              </div>
+
+              <div class="day-section-title"><span class="icon">🌙</span>เย็น: กลับ Kawaguchiko – ดินเนอร์ + ออนเซ็น</div>
+              <ul class="bullet-list">
+                <li>ขับกลับที่พัก (~40–50 นาที)</li>
+                <li>แช่ออนเซ็น (ถ้าโรงแรมมี) ให้ผู้สูงอายุผ่อนคลายขาหลังเดินทั้งวัน</li>
+                <li>ทานร้านดัง เช่น <strong>Houtou Fudou</strong> (หม้อไฟฮ็อตโต) หรือร้านใกล้โรงแรม</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Day 3 -->
+          <details class="day-card">
+            <summary>
+              <div class="day-pill">Day 3 · 11 เม.ย. 2026</div>
+              <div class="day-main">
+                <div class="day-title">
+                  Hakone · Owakudani + Gotemba Outlet
+                </div>
+                <div class="day-sub">
+                  🥚 ไข่ดำ Owakudani + Ropeway + ช้อปปิง Gotemba → กลับมานอน Kawaguchiko
+                </div>
+              </div>
+              <div class="day-chevron">⌄</div>
+            </summary>
+            <div class="day-content">
+              <div class="day-section-title"><span class="icon">🚗</span>เช้า: ขับ Kawaguchiko → Hakone (Togendai Station)</div>
+              <ul class="bullet-list">
+                <li>ออกจากโรงแรม ~08:00–08:30</li>
+                <li>ขับไป <strong>Hakone Ropeway – Togendai Station</strong> ริมทะเลสาบ Ashi (~1.5 ชม.)</li>
+                <li><strong>ที่จอดรถ:</strong> Togendai Parking (ลานใหญ่ ใกล้ Ropeway/เรือโจรสลัด)</li>
+              </ul>
+
+              <div class="day-section-title"><span class="icon">🥚</span>สาย: Ropeway → Owakudani ไข่ดำ</div>
+              <ul class="bullet-list">
+                <li>ขึ้น <strong>Hakone Ropeway</strong> จาก Togendai → สถานี <strong>Owakudani</strong></li>
+                <li>แนะนำซื้อตั๋วไป–กลับ Togendai ⇆ Owakudani เพื่อกลับมาที่รถสะดวก</li>
+                <li>ด้านบน: เดินดูปล่องไอน้ำกำมะถัน + ซื้อ <strong>ไข่ดำ (Kuro-tamago)</strong></li>
+              </ul>
+              <div class="callout">
+                • กลิ่นกำมะถันค่อนข้างแรง – ถ้าใครมีปัญหาปอด/หัวใจ ให้หลบในโซนร้านค้าหรือโซนลมเบา<br />
+                • ทางเดินไม่ชันมาก แต่ควรดูพื้นเวลาขึ้น–ลง
+              </div>
+
+              <div class="day-section-title"><span class="icon">🍱</span>เที่ยง: กลับ Togendai → ทานข้าว</div>
+              <ul class="bullet-list">
+                <li>นั่ง Ropeway กลับ Togendai</li>
+                <li>ทานอาหารกลางวันในสถานีหรือร้านริมทะเลสาบ Ashi</li>
+                <li>ถ้าอยากนั่งเรือโจรสลัดชมวิวสามารถเพิ่มได้ แต่ควรประเมินแรงผู้สูงอายุอีกที</li>
+              </ul>
+
+              <div class="day-section-title"><span class="icon">🛍️</span>บ่าย: Gotemba Premium Outlets</div>
+              <ul class="bullet-list">
+                <li>ขับจาก Togendai → <strong>Gotemba Premium Outlets</strong> (~40–50 นาที)</li>
+                <li><strong>ที่จอดรถ:</strong> ตามป้าย “Parking” ใกล้ West Zone/Central (มี shuttle ภายในฟรี)</li>
+                <li>ช้อปแบรนด์ต่าง ๆ + ถ่ายฟูจิด้านหลัง Outlet ถ้าอากาศเปิด</li>
+              </ul>
+              <div class="callout">
+                👵 ให้ผู้สูงอายุเดินเฉพาะโซนใกล้จุดจอดรถ แล้วหาจุดนั่งรอ ส่วนคนอื่นสามารถเดินต่อได้ โดยนัด “จุดรวมตัว” ให้ชัด
+              </div>
+
+              <div class="day-section-title"><span class="icon">🌙</span>เย็น: กลับ Kawaguchiko</div>
+              <ul class="bullet-list">
+                <li>ออกจาก Gotemba ไม่เกิน 17:00</li>
+                <li>ขับกลับที่พัก ~1–1.5 ชม.</li>
+                <li>ถึงโรงแรม → ออนเซ็น + เตรียมตัวสำหรับวันย้ายเมืองเข้า Tokyo ในวันถัดไป</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Day 4 -->
+          <details class="day-card">
+            <summary>
+              <div class="day-pill">Day 4 · 12 เม.ย. 2026</div>
+              <div class="day-main">
+                <div class="day-title">
+                  Kawaguchiko → Tokyo (Ueno)
+                </div>
+                <div class="day-sub">
+                  🚗 ย้ายเมือง + คืนรถ + Ueno Park ซากุระ + Ameyoko
+                </div>
+              </div>
+              <div class="day-chevron">⌄</div>
+            </summary>
+            <div class="day-content">
+              <div class="day-section-title"><span class="icon">🏙️</span>เช้า: เช็คเอาต์ &amp; ขับเข้า Tokyo</div>
+              <ul class="bullet-list">
+                <li>ทานอาหารเช้า / เก็บของ / เช็คเอาต์</li>
+                <li>ออกจาก Kawaguchiko ~09:00–10:00</li>
+                <li>ขับเข้า Tokyo (เป้าโซน Ueno) ใช้ ~2–2.5 ชม. เผื่อรถติด</li>
+              </ul>
+
+              <div class="day-section-title"><span class="icon">🚙</span>กลางวัน: คืนรถ &amp; เข้าที่พัก Ueno</div>
+              <ul class="bullet-list">
+                <li>คืนรถที่สาขารถเช่าในเมือง (ใกล้ <strong>Ueno / Okachimachi / Akihabara</strong> หรือ Shinjuku)</li>
+                <li>นั่ง JR / Metro ไปโรงแรมแถว <strong>Ueno Station</strong></li>
+                <li>เช็คอิน / พักผ่อนสั้น ๆ</li>
+              </ul>
+              <div class="callout">
+                ✅ โรงแรมแถว Ueno ควรเดินถึง <strong>Keisei Ueno Station (Skyliner)</strong> ได้ใน 5–10 นาที เพื่อความสะดวกวันกลับ
+              </div>
+
+              <div class="day-section-title"><span class="icon">🌸</span>บ่าย–เย็น: Ueno Park &amp; Ameyoko</div>
+              <ul class="bullet-list">
+                <li>เดินจากโรงแรมไป <strong>Ueno Park</strong> เส้นหลักซากุระ</li>
+                <li>ผู้สูงอายุไม่ต้องเดินยาว เลือกโซนทางเรียบใกล้สระ Shinobazu ก็พอ</li>
+                <li>ช่วงเย็นลงไปเดิน <strong>Ameyoko Shopping Street</strong> (ระหว่าง Ueno–Okachimachi)</li>
+              </ul>
+              <div class="callout">
+                ⚠️ ช่วงซากุระ Ueno คนเยอะมาก โดยเฉพาะ 11:00–15:00 ถ้าไปช่วงคนแน่น ให้เดินริมทาง ไม่ฝืนแทรกเข้าแถวกลาง ๆ
+              </div>
+            </div>
+          </details>
+
+          <!-- Day 5 -->
+          <details class="day-card">
+            <summary>
+              <div class="day-pill">Day 5 · 13 เม.ย. 2026</div>
+              <div class="day-main">
+                <div class="day-title">
+                  Asakusa · Sensoji · Sumida Park · Tokyo Skytree
+                </div>
+                <div class="day-sub">
+                  🛕 เที่ยววัดดัง + ซากุะริมแม่น้ำ + ห้าง Skytree เดินสบาย
+                </div>
+              </div>
+              <div class="day-chevron">⌄</div>
+            </summary>
+            <div class="day-content">
+              <div class="day-section-title"><span class="icon">⛩️</span>เช้า: Asakusa &amp; Sensoji</div>
+              <ul class="bullet-list">
+                <li>จาก <strong>Ueno Station</strong> → นั่ง Ginza Line ไป <strong>Asakusa Station</strong> (ออก ~08:30–09:00)</li>
+                <li>เที่ยววัด <strong>Sensoji</strong> + ถนน <strong>Nakamise-dori</strong> ของฝาก/ขนม</li>
+              </ul>
+              <div class="callout">
+                💡 ไปก่อน 10:00 คนยังไม่แน่น เดินสบาย ถ่ายรูปง่าย เหมาะกับผู้สูงอายุ
+              </div>
+
+              <div class="day-section-title"><span class="icon">🍱</span>เที่ยง: อาหารกลางวันแถว Asakusa</div>
+              <ul class="bullet-list">
+                <li>เลือกร้านโซบะ / เทมปุระ / ข้าวหน้าเทมปุระ แถว Asakusa</li>
+                <li>ถ้าร้านดังคิวยาว เลือกร้านรอง ๆ ที่คนท้องถิ่นเข้า แต่อร่อยไม่แพ้กัน</li>
+              </ul>
+
+              <div class="day-section-title"><span class="icon">🌉</span>บ่าย: Sumida Park &amp; Tokyo Skytree Town</div>
+              <ul class="bullet-list">
+                <li>เดินหรือนั่งรถไฟสั้น ๆ ไป <strong>Sumida Park</strong> ริมแม่น้ำ วิว Skytree + ซากุระ</li>
+                <li>จากนั้นไป <strong>Tokyo Skytree Town / Solamachi</strong> (ห้างในตึก Skytree)</li>
+                <li>ใครอยากขึ้นจุดชมวิว Skytree ให้จองตั๋วล่วงหน้าทางออนไลน์</li>
+              </ul>
+              <div class="callout">
+                👵 ถ้าผู้สูงอายุไม่อยากเดินริมแม่น้ำ ให้ไปนั่งพัก/ช้อปในห้าง Solamachi รอได้ มีที่นั่งเยอะและแอร์เย็นสบาย
+              </div>
+            </div>
+          </details>
+
+          <!-- Day 6 -->
+          <details class="day-card">
+            <summary>
+              <div class="day-pill">Day 6 · 14 เม.ย. 2026</div>
+              <div class="day-main">
+                <div class="day-title">
+                  Nikko Day Trip
+                </div>
+                <div class="day-sub">
+                  🚆 Ueno → Nikko · เน้นวิว + ซากุระ เดินไม่โหด รักษากำลังผู้สูงอายุ
+                </div>
+              </div>
+              <div class="day-chevron">⌄</div>
+            </summary>
+            <div class="day-content">
+              <div class="day-section-title"><span class="icon">🚆</span>เช้า: Ueno → Nikko</div>
+              <ul class="bullet-list">
+                <li>ออกจาก <strong>JR Ueno Station</strong> ช่วง 07:30–08:00</li>
+                <li>นั่ง JR Utsunomiya Line หรือ Shinkansen + Local ไปลง <strong>Nikko Station</strong></li>
+                <li>จากสถานี → นั่งบัสไปโซน <strong>Shinkyo Bridge / World Heritage Area</strong></li>
+              </ul>
+
+              <div class="day-section-title"><span class="icon">🌉</span>สาย: Shinkyo Bridge + Tamozawa Imperial Villa</div>
+              <ul class="bullet-list">
+                <li><strong>Shinkyo Bridge</strong> – สะพานแดง iconic + วิวซากุระ</li>
+                <li><strong>Tamozawa Imperial Villa</strong> – วังเก่า + สวนสวย ทางเดินดี เหมาะผู้สูงอายุ</li>
+              </ul>
+
+              <div class="day-section-title"><span class="icon">🏞️</span>บ่าย: Kanmangafuchi Abyss (เดินชิล)</div>
+              <ul class="bullet-list">
+                <li>นั่งบัส/แท็กซี่สั้น ๆ ไป <strong>Kanmangafuchi Abyss</strong></li>
+                <li>เดินเส้นสั้น ๆ ริมน้ำ + รูปปั้นหินเรียงกัน บรรยากาศเงียบสงบ</li>
+                <li>ไม่จำเป็นต้องเดินจนสุดทาง เลือกจบเส้นทางที่ทุกคนยังไหว</li>
+              </ul>
+              <div class="callout">
+                ❌ แนะนำ <strong>เลี่ยง Toshogu Shrine</strong> ถ้ากลุ่มมีผู้สูงอายุ เพราะบันไดเยอะ ทางชัน เดินหนัก
+              </div>
+
+              <div class="day-section-title"><span class="icon">🌙</span>เย็น: กลับ Tokyo</div>
+              <ul class="bullet-list">
+                <li>นั่งบัสกลับ Nikko Station</li>
+                <li>นั่ง JR กลับ Ueno</li>
+                <li>หาอาหารเย็นใกล้โรงแรม / Ueno / Okachimachi แล้วพักผ่อน</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Day 7 -->
+          <details class="day-card">
+            <summary>
+              <div class="day-pill">Day 7 · 15 เม.ย. 2026</div>
+              <div class="day-main">
+                <div class="day-title">
+                  Tokyo Shopping Day
+                </div>
+                <div class="day-sub">
+                  🛍️ วันเบาหลัง Nikko เลือกได้ 1–2 โซน: Shinjuku / Shibuya / Ginza
+                </div>
+              </div>
+              <div class="day-chevron">⌄</div>
+            </summary>
+            <div class="day-content">
+              <div class="day-section-title"><span class="icon">🛍️</span>ตัวเลือกโซนช้อป</div>
+              <ul class="bullet-list">
+                <li>
+                  <strong>1) Shinjuku</strong><br />
+                  - ห้าง: Lumine, Takashimaya, Isetan<br />
+                  - เครื่องใช้ไฟฟ้า/ของเล่น: Bic Camera, Yodobashi<br />
+                  - เดินทาง: Ueno → JR Yamanote Line → Shinjuku
+                </li>
+                <li>
+                  <strong>2) Shibuya + Harajuku</strong><br />
+                  - Shibuya Scramble, Shibuya 109, Parco<br />
+                  - Harajuku – Takeshita-dori (แฟชั่นวัยรุ่น)
+                </li>
+                <li>
+                  <strong>3) Ginza</strong><br />
+                  - แบรนด์หรู: Mitsukoshi, Ginza Six, Uniqlo Flagship<br />
+                  - ทางเดินราบ มีที่นั่งพักเยอะ เหมาะผู้สูงอายุ
+                </li>
+              </ul>
+              <div class="callout">
+                👵 ถ้ามีผู้สูงอายุ แนะนำ <strong>Ginza</strong> หรือโซนห้างใหญ่ใน Shinjuku เดินในอาคาร มีลิฟต์/บันไดเลื่อน สภาพแวดล้อมสบายกว่าเดินถนนโล่ง ๆ
+              </div>
+              <div class="day-section-title"><span class="icon">📍</span>Tip เล็ก ๆ</div>
+              <ul class="bullet-list">
+                <li>ตกลง “จุดรวมตัวตอนเย็น” ให้ชัด เช่น พบกันหน้า Uniqlo Ginza 18:00</li>
+                <li>แยกกลุ่มช้อปได้ แต่อย่าลืมแชร์โลเคชันกันในไลน์หรือแอปแผนที่</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Day 8 -->
+          <details class="day-card">
+            <summary>
+              <div class="day-pill">Day 8 · 16 เม.ย. 2026</div>
+              <div class="day-main">
+                <div class="day-title">
+                  Ueno → Narita (กลับไทย)
+                </div>
+                <div class="day-sub">
+                  ☕ เช้าเบา ๆ แถวโรงแรม → Skyliner → NRT → กลับบ้าน
+                </div>
+              </div>
+              <div class="day-chevron">⌄</div>
+            </summary>
+            <div class="day-content">
+              <div class="day-section-title"><span class="icon">⏰</span>เช้า: เช็คเอาต์ &amp; เดินเล่นเบา ๆ</div>
+              <ul class="bullet-list">
+                <li>ตื่น ~07:00–07:30 เก็บของ / เช็คเอาต์</li>
+                <li>ฝากกระเป๋าไว้ที่โรงแรมถ้าต้องการแวะคาเฟ่ใกล้ ๆ</li>
+                <li>ไม่ควรวางแผนไปไหนไกล เน้นร้านสะดวกซื้อ/คาเฟ่แถวที่พัก</li>
+              </ul>
+
+              <div class="day-section-title"><span class="icon">🚆</span>เดินทางสู่สนามบิน</div>
+              <ul class="bullet-list">
+                <li>เดินไป <strong>Keisei Ueno Station</strong> (คนละสถานีกับ JR Ueno)</li>
+                <li>ขึ้น <strong>Keisei Skyliner</strong> ใช้เวลาประมาณ 40–45 นาทีถึง Narita</li>
+                <li>เวลาที่ดี: ถึงสนามบินอย่างน้อย 3 ชม. ก่อนเครื่องออก → เลือกรอบ Skyliner ~09:30–10:00</li>
+              </ul>
+              <div class="callout">
+                • ซื้อตั๋ว Skyliner ล่วงหน้าจะสบายใจกว่า โดยเฉพาะรอบเช้า<br />
+                • เตรียมจัดกระเป๋า/ของเหลว/Power bank ให้พร้อมก่อนถึง Security เพื่อลดเวลาเช็คกระเป๋า
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUMMARY -->
+    <section id="summary">
+      <div class="section-card">
+        <div class="section-header">
+          <div class="section-title">
+            ✅ สรุปจุดเด่นของแผนนี้
+          </div>
+        </div>
+        <ul class="highlight-list">
+          <li>ใช้รถเช่าเฉพาะช่วงที่คุ้มที่สุด (9–12 เม.ย.) ประหยัดแรง+เวลาสำหรับกลุ่ม 6 คน + ผู้สูงอายุ</li>
+          <li>เก็บครบ: ฟูจิ + ซากุระ + ทะเลสาบ / Owakudani + ไข่ดำ / Gotemba Outlet / Ueno–Asakusa–Skytree / Nikko / วันช้อป Tokyo</li>
+          <li>ออกแบบวันหนัก–วันเบาสลับกัน → เที่ยวสนุก แต่ไม่ล้าจนเกินไป</li>
+          <li>ฐานที่พัก Ueno สะดวกต่อทั้ง Nikko และวันกลับด้วย Skyliner</li>
+        </ul>
+        <div class="note-box">
+          💭 ถ้าดูพยากรณ์อากาศล่วงหน้าแล้วเจอวันที่ฝนตกหรือเมฆหนา สามารถสลับวัน
+          <strong>Outdoor (Asakusa/Nikko)</strong> กับวันช้อปในเมืองได้ทันที โดยโครงสร้างแผนยังไม่พัง
+        </div>
+      </div>
+    </section>
+
+    <!-- IDEAS -->
+    <section id="ideas">
+      <div class="section-card">
+        <div class="section-header">
+          <div class="section-title">
+            🧩 ไอเดียที่คุณอาจเพิ่ม/ปรับได้เอง
+          </div>
+        </div>
+        <ul class="highlight-list">
+          <li>สลับวันที่ 13 ↔ 15 ถ้าอยากให้วัน Outdoor ไปตรงกับช่วงอากาศดีที่สุด</li>
+          <li>เพิ่ม “ลิสต์ร้านอาหารเป้าหมาย” แยกไฟล์อีกหน้า แล้วลิงก์จากแต่ละวันใน web นี้ได้</li>
+          <li>ถ้าดูพยากรณ์แล้ว Nikko ฝนตก อาจสลับกับ Tokyo Shopping Day</li>
+        </ul>
+        <div class="note-box">
+          ✏️ หน้าเว็บนี้สามารถใช้เป็น “แม่แบบ” ได้เลย ถ้าจะทำทริปอื่นในอนาคต แค่เปลี่ยนชื่อเมือง/วันที่และเนื้อหาในแต่ละ Day ก็พร้อมใช้งานบนมือถือทันที
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
